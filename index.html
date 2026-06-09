@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📋 TaskFlow</h1>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h2 id="totalTasks">0</h2>
+            <p>Total</p>
+        </div>
+
+        <div class="card">
+            <h2 id="pendingTasks">0</h2>
+            <p>Pendentes</p>
+        </div>
+
+        <div class="card">
+            <h2 id="completedTasks">0</h2>
+            <p>Concluídas</p>
+        </div>
+
+    </div>
+
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Digite uma tarefa"
+        >
+
+        <button onclick="addTask()">
+            Adicionar
+        </button>
+
+    </div>
+
+    <div class="extra-fields">
+
+        <input
+            type="date"
+            id="dueDate"
+        >
+
+        <select id="priority">
+            <option value="Baixa">🟢 Baixa</option>
+            <option value="Média">🟡 Média</option>
+            <option value="Alta">🔴 Alta</option>
+        </select>
+
+    </div>
+
+    <div class="filters">
+
+        <button onclick="filterTasks('all')">
+            Todas
+        </button>
+
+        <button onclick="filterTasks('pending')">
+            Pendentes
+        </button>
+
+        <button onclick="filterTasks('completed')">
+            Concluídas
+        </button>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
