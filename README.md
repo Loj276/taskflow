@@ -2,13 +2,12 @@
 
 Sistema de gerenciamento de tarefas desenvolvido com HTML, CSS e JavaScript.
 
-## Funcionalidades
-
-- Adicionar tarefas
-- Excluir tarefas
-- Marcar como concluídas
-- Filtrar tarefas
-- Armazenamento local
+- ✅ Adicionar novas tarefas
+- ✅ Excluir tarefas
+- ✅ Marcar tarefas como concluídas
+- ✅ Definir prioridade (Baixa, Média ou Alta)
+- ✅ Adicionar data de vencimento
+- ✅ Filtrar tarefas por status (Todas, Pendentes e Concluídas)
 
 ## Tecnologias
 
